@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenith</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="header-panel">
+            <button class="icon-btn" aria-label="Menu">Menu</button>
+
+            <div class="header-title">
+                <h1>Zenith</h1>
+                <p>Trading support for beginners</p>
+            </div>
+
+            <button class="icon-btn" aria-label="Search">Search</button>
+        </header>
+
+        <main class="content-area">
+            <section class="home-screen" id="homeScreen">
+                <div class="balance-panel">
+                    <div class="balance-label">Portfolio balance</div>
+                    <div class="balance-value" id="balanceValue">$0.00</div>
+                </div>
+
+                <div class="action-panel">
+                    <button class="log-button" onclick="openLogTrade()">Log trade</button>
+                    <button class="review-button reset-button" onclick="resetTrades()">Reset history</button>
+                </div>
+
+                <div class="journal-panel">
+                    <div class="journal-label">Trade journal</div>
+
+                    <div class="entry-card" id="entryCard">
+                        <p>No trades journaled yet.</p>
+                    </div>
+
+                    <button class="emotion-row" onclick="openLogTrade()">
+                        <span>Emotion: Anxious</span>
+                        <span class="chevron">></span>
+                    </button>
+
+                    <button class="review-button" onclick="openReview()">Review past trades</button>
+                </div>
+
+                <div class="news-panel" id="newsPanel">
+                    <div class="news-heading">Market news</div>
+
+                    <div id="forexNewsList">
+                        <div class="news-item">
+                            <div class="impact-dot impact-loading"></div>
+                            <div>
+                                <h2>Loading ForexFactory news...</h2>
+                                <p>Fetching this week's economic calendar.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="log-screen hidden" id="logScreen">
+                <div class="log-header">
+                    <button class="back-btn" onclick="backToHome()" aria-label="Back">Back</button>
+
+                    <div>
+                        <div class="log-title">Log trade</div>
+                        <p class="subtext">Enter the trade details before submitting.</p>
+                    </div>
+                </div>
+
+                <form class="log-form" onsubmit="event.preventDefault(); saveTrade();">
+                    <label>
+                        Symbol
+                        <input type="text" name="symbol" placeholder="AAPL" required>
+                    </label>
+
+                    <label>
+                        Long or Short
+                        <select name="longShort" required>
+                            <option value="">Select</option>
+                            <option value="Long">Long</option>
+                            <option value="Short">Short</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Entry price
+                        <input type="number" name="entry" step="0.001" placeholder="25.795" required>
+                    </label>
+
+                    <label>
+                        Exit price
+                        <input type="number" name="exit" step="0.001" placeholder="26.321" required>
+                    </label>
+
+                    <label>
+                        Result
+                        <input type="text" name="result" placeholder="+758" required>
+                    </label>
+
+                    <label>
+                        Emotion
+                        <input type="text" name="emotion" placeholder="Anxious, calm, confident">
+                    </label>
+
+                    <label>
+                        Notes
+                        <textarea name="notes" placeholder="Why did you take this trade?"></textarea>
+                    </label>
+
+                    <button type="submit" class="save-button">Submit trade</button>
+                </form>
+            </section>
+
+            <section class="review-screen hidden" id="reviewScreen">
+                <div class="log-header">
+                    <button class="back-btn" onclick="backToHome()" aria-label="Back">Back</button>
+
+                    <div>
+                        <div class="log-title">Past trades</div>
+                        <p class="subtext">See all your logged trades in one place.</p>
+                    </div>
+                </div>
+
+                <div class="review-list" id="reviewList"></div>
+            </section>
+
+            <section class="news-screen hidden" id="newsScreen">
+                <div class="log-header">
+                    <button class="back-btn" onclick="backToHome()" aria-label="Back">Back</button>
+
+                    <div>
+                        <div class="log-title">Market news</div>
+                        <p class="subtext">ForexFactory economic calendar.</p>
+                    </div>
+                </div>
+
+                <div id="forexNewsListFull">
+                    <div class="news-item">
+                        <div class="impact-dot impact-loading"></div>
+                        <div>
+                            <h2>Loading ForexFactory news...</h2>
+                            <p>Fetching this week's economic calendar.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="psychology-screen hidden" id="psychologyScreen">
+                <div class="log-header">
+                    <button class="back-btn" onclick="backToHome()" aria-label="Back">Back</button>
+
+                    <div>
+                        <div class="log-title">Psychology</div>
+                        <p class="subtext">Track your mindset before trading.</p>
+                    </div>
+                </div>
+
+                <div class="entry-card">
+                    <div class="entry-title">Before you trade</div>
+
+                    <div class="entry-details">
+                        <div><span class="entry-key">Mood:</span> Calm</div>
+                        <div><span class="entry-key">Risk:</span> Controlled</div>
+                        <div><span class="entry-key">Plan:</span> Wait for setup</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <nav class="bottom-nav">
+            <button class="nav-item active" onclick="showHome()">Home</button>
+            <button class="nav-item" onclick="openReview()">Journal</button>
+            <button class="nav-item" onclick="showNews()">News</button>
+            <button class="nav-item" onclick="showPsychology()">Psychology</button>
+        </nav>
+    </div>
+
+    <script src="balance.js"></script>
+</body>
+</html>

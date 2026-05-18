@@ -1,0 +1,177 @@
+{
+  "lastUpdated": "2026-05-13T11:25:00",
+  "version": 5,
+  "events": [
+    {
+      "id": 1,
+      "country": "USD",
+      "impact": "High",
+      "title": "Core CPI m/m",
+      "date": "2026-05-14T12:30:00",
+      "forecast": "0.4%",
+      "previous": "0.3%"
+    },
+    {
+      "id": 2,
+      "country": "USD",
+      "impact": "High",
+      "title": "CPI m/m",
+      "date": "2026-05-14T12:30:00",
+      "forecast": "0.6%",
+      "previous": "0.6%"
+    },
+    {
+      "id": 3,
+      "country": "USD",
+      "impact": "High",
+      "title": "CPI y/y",
+      "date": "2026-05-14T12:30:00",
+      "forecast": "3.8%",
+      "previous": "3.7%"
+    },
+    {
+      "id": 4,
+      "country": "GBP",
+      "impact": "High",
+      "title": "GDP m/m",
+      "date": "2026-05-15T07:00:00",
+      "forecast": "-0.1%",
+      "previous": "0.5%"
+    },
+    {
+      "id": 5,
+      "country": "GBP",
+      "impact": "Medium",
+      "title": "Prelim GDP q/q",
+      "date": "2026-05-15T07:00:00",
+      "forecast": "0.6%",
+      "previous": "0.1%"
+    },
+    {
+      "id": 6,
+      "country": "USD",
+      "impact": "High",
+      "title": "Core PPI m/m",
+      "date": "2026-05-15T12:30:00",
+      "forecast": "0.3%",
+      "previous": "0.1%"
+    },
+    {
+      "id": 7,
+      "country": "USD",
+      "impact": "High",
+      "title": "PPI m/m",
+      "date": "2026-05-15T12:30:00",
+      "forecast": "0.5%",
+      "previous": "0.5%"
+    },
+    {
+      "id": 8,
+      "country": "USD",
+      "impact": "High",
+      "title": "Core Retail Sales m/m",
+      "date": "2026-05-16T12:30:00",
+      "forecast": "0.7%",
+      "previous": "1.9%"
+    },
+    {
+      "id": 9,
+      "country": "USD",
+      "impact": "High",
+      "title": "Retail Sales m/m",
+      "date": "2026-05-16T12:30:00",
+      "forecast": "0.5%",
+      "previous": "1.7%"
+    },
+    {
+      "id": 10,
+      "country": "USD",
+      "impact": "Medium",
+      "title": "Unemployment Claims",
+      "date": "2026-05-16T12:30:00",
+      "forecast": "205K",
+      "previous": "200K"
+    },
+    {
+      "id": 11,
+      "country": "GBP",
+      "impact": "High",
+      "title": "Claimant Count Change",
+      "date": "2026-05-19T07:00:00",
+      "forecast": "26.8K",
+      "previous": "-"
+    },
+    {
+      "id": 12,
+      "country": "GBP",
+      "impact": "Medium",
+      "title": "Average Earnings Index 3m/y",
+      "date": "2026-05-19T07:00:00",
+      "forecast": "3.8%",
+      "previous": "-"
+    },
+    {
+      "id": 13,
+      "country": "CAD",
+      "impact": "High",
+      "title": "CPI m/m",
+      "date": "2026-05-19T12:30:00",
+      "forecast": "0.9%",
+      "previous": "-"
+    },
+    {
+      "id": 14,
+      "country": "CAD",
+      "impact": "Medium",
+      "title": "Common CPI y/y",
+      "date": "2026-05-19T12:30:00",
+      "forecast": "2.6%",
+      "previous": "-"
+    },
+    {
+      "id": 15,
+      "country": "CAD",
+      "impact": "Medium",
+      "title": "Median CPI y/y",
+      "date": "2026-05-19T12:30:00",
+      "forecast": "2.3%",
+      "previous": "-"
+    },
+    {
+      "id": 16,
+      "country": "EUR",
+      "impact": "High",
+      "title": "ECB Interest Rate Decision",
+      "date": "2026-05-20T13:00:00",
+      "forecast": "4.50%",
+      "previous": "4.25%"
+    },
+    {
+      "id": 17,
+      "country": "JPY",
+      "impact": "Medium",
+      "title": "BoJ Interest Rate Decision",
+      "date": "2026-05-20T11:00:00",
+      "forecast": "-0.10%",
+      "previous": "-0.10%"
+    },
+    {
+      "id": 18,
+      "country": "AUD",
+      "impact": "High",
+      "title": "Employment Change",
+      "date": "2026-05-21T01:30:00",
+      "forecast": "25K",
+      "previous": "30K"
+    },
+    {
+      "id": 19,
+      "country": "NZD",
+      "impact": "Medium",
+      "title": "Trade Balance",
+      "date": "2026-05-21T21:45:00",
+      "forecast": "-$0.5B",
+      "previous": "-$0.3B"
+    }
+  ]
+}
